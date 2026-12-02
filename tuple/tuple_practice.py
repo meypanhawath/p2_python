@@ -1,0 +1,20 @@
+student = ("Dara", 20, "Computer Science", "Year 3")
+print("Task 1:")
+print("Name:", student[0])
+print("Major:", student[2])
+print("Total items:", len(student))
+print("Year:", student[-1])
+
+courses = ("Python", "Database", "Networking", "Python", "Web Development")
+print("Task 2:")
+print("Python appears:", courses.count("Python"), "times")
+print("Index of Networking:", courses.index("Networking"))
+for course in courses:
+    print(course)
+
+registered_courses = ("Python", "Database", "Networking")
+courses_list = list(registered_courses)
+courses_list.append("Cloud Computing")
+registered_courses = tuple(courses_list)
+print("Task 3:")
+print("Updated registration:", registered_courses)
